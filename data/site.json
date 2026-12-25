@@ -1,0 +1,199 @@
+{
+  "village": {
+    "name_mr": "ग्रामपंचायत धावरी बु.",
+    "name_en": "Gram Panchayat Dhawari Bk.",
+    "taluka_mr": "ता. भोकर",
+    "taluka_en": "Taluka Bhokar",
+    "district_mr": "जि. नांदेड",
+    "district_en": "District Nanded",
+    "state_mr": "महाराष्ट्र शासन",
+    "state_en": "Government of Maharashtra",
+    "department_mr": "ग्राम विकास विभाग",
+    "department_en": "Rural Development Department",
+    "tagline_mr": "स्वच्छ, सक्षम, पारदर्शक आणि विकसित गावाकडे वाटचाल",
+    "tagline_en": "Towards a clean, capable, transparent and developed village",
+    "domain": "gpdhawari.in",
+    "office_address_mr": "ग्रामपंचायत कार्यालय, धावरी बु., ता. भोकर, जि. नांदेड, महाराष्ट्र",
+    "office_address_en": "Gram Panchayat Office, Dhawari Bk., Taluka Bhokar, District Nanded, Maharashtra",
+    "phone": "",
+    "email": "",
+    "office_hours_mr": "कार्यालयीन वेळ: माहिती अद्ययावत करणे बाकी",
+    "office_hours_en": "Office hours: To be updated"
+  },
+  "hero": {
+    "welcome_mr": "आपले सहर्ष स्वागत!",
+    "welcome_en": "A warm welcome!",
+    "intro_mr": "ग्रामपंचायत धावरी बु.च्या अधिकृत संकेतस्थळावर आपले स्वागत आहे. गावातील सेवा, योजना, विकासकामे, सूचना आणि आर्थिक पारदर्शकतेची माहिती येथे उपलब्ध करून दिली जाईल.",
+    "intro_en": "Welcome to the official website of Gram Panchayat Dhawari Bk. Find citizen services, schemes, development works, notices and public information here.",
+    "announcement_mr": "ग्रामपंचायतीच्या सूचना व नवीन घडामोडी येथे नियमित अद्ययावत केल्या जातील.",
+    "announcement_en": "Notices and village updates will be published here regularly."
+  },
+  "villageFacts": [
+    {
+      "label_mr": "लोकसंख्या",
+      "label_en": "Population",
+      "value": "माहिती अद्ययावत करणे बाकी"
+    },
+    {
+      "label_mr": "कुटुंब संख्या",
+      "label_en": "Households",
+      "value": "माहिती अद्ययावत करणे बाकी"
+    },
+    {
+      "label_mr": "साक्षरता दर",
+      "label_en": "Literacy rate",
+      "value": "माहिती अद्ययावत करणे बाकी"
+    },
+    {
+      "label_mr": "एकूण क्षेत्रफळ",
+      "label_en": "Total area",
+      "value": "माहिती अद्ययावत करणे बाकी"
+    }
+  ],
+  "notices": [
+    {
+      "title_mr": "वेबसाइट सुरूवात",
+      "title_en": "Website launch",
+      "date": "2026-12-23",
+      "category": "सूचना / Notice",
+      "body_mr": "ग्रामपंचायत धावरी बु.चे संकेतस्थळ तयार करण्याचे काम सुरू आहे. अधिकृत माहिती टप्प्याटप्प्याने अद्ययावत केली जाईल.",
+      "body_en": "The Gram Panchayat Dhawari Bk. website is being set up. Official information will be updated in phases.",
+      "attachment": "",
+      "pinned": true
+    }
+  ],
+  "developmentWorks": [],
+  "initiatives": [],
+  "schemes": [
+    {
+      "name_mr": "केंद्र व राज्य शासनाच्या योजना",
+      "name_en": "Central and State Government Schemes",
+      "details_mr": "लागू योजना, पात्रता, अर्ज प्रक्रिया आणि आवश्यक कागदपत्रांची माहिती येथे अद्ययावत केली जाईल.",
+      "details_en": "Applicable schemes, eligibility, application process and required documents will be updated here.",
+      "link": ""
+    }
+  ],
+  "citizenServices": [
+    {
+      "name_mr": "जन्म प्रमाणपत्र",
+      "name_en": "Birth Certificate",
+      "details_mr": "जन्म नोंदणी व प्रमाणपत्रासाठी ग्रामपंचायत कार्यालयाशी संपर्क साधावा.",
+      "details_en": "Contact the Gram Panchayat office for birth registration and certificate information.",
+      "link": ""
+    },
+    {
+      "name_mr": "मृत्यू प्रमाणपत्र",
+      "name_en": "Death Certificate",
+      "details_mr": "मृत्यू नोंदणी व प्रमाणपत्रासाठी ग्रामपंचायत कार्यालयाशी संपर्क साधावा.",
+      "details_en": "Contact the Gram Panchayat office for death registration and certificate information.",
+      "link": ""
+    },
+    {
+      "name_mr": "विवाह नोंदणी / प्रमाणपत्र",
+      "name_en": "Marriage Registration / Certificate",
+      "details_mr": "उपलब्ध सेवा व प्रक्रिया कार्यालयाकडून निश्चित करून येथे अद्ययावत करावी.",
+      "details_en": "Service availability and procedure will be confirmed by the office and updated here.",
+      "link": ""
+    },
+    {
+      "name_mr": "आपले सरकार (RTS)",
+      "name_en": "Aaple Sarkar (RTS)",
+      "details_mr": "महाराष्ट्र शासनाच्या सेवा हक्क पोर्टलवर जाण्यासाठी अधिकृत दुवा.",
+      "details_en": "Official Maharashtra Right to Public Services portal.",
+      "link": "https://aaplesarkar.mahaonline.gov.in/"
+    }
+  ],
+  "finance": {
+    "intro_mr": "ग्रामपंचायतीचे अंदाजपत्रक, उत्पन्नाचे स्रोत, खर्चाचे वर्गीकरण आणि लेखापरीक्षणाशी संबंधित अधिकृत माहिती येथे प्रकाशित केली जाईल.",
+    "intro_en": "Official budget, revenue sources, expenditure categories and audit-related information will be published here.",
+    "documents": []
+  },
+  "infrastructure": [
+    {
+      "name_mr": "पाणीपुरवठा व स्वच्छता",
+      "name_en": "Water Supply & Sanitation",
+      "details_mr": "पाणीपुरवठा व्यवस्था, स्वच्छता उपक्रम व सुविधा यांची माहिती अद्ययावत करणे बाकी.",
+      "details_en": "Details of water supply systems, sanitation drives and facilities are to be updated."
+    },
+    {
+      "name_mr": "रस्ते व पथदिवे",
+      "name_en": "Roads & Streetlights",
+      "details_mr": "गावातील रस्ते व पथदिव्यांची माहिती अद्ययावत करणे बाकी.",
+      "details_en": "Village roads and streetlight information is to be updated."
+    },
+    {
+      "name_mr": "शाळा, अंगणवाडी व आरोग्य",
+      "name_en": "Schools, Anganwadi & Health",
+      "details_mr": "शैक्षणिक व आरोग्य सुविधांची माहिती अद्ययावत करणे बाकी.",
+      "details_en": "Education and health facility information is to be updated."
+    },
+    {
+      "name_mr": "इतर सार्वजनिक सुविधा",
+      "name_en": "Other Public Facilities",
+      "details_mr": "वाचनालय, खेळाचे मैदान, समाजमंदिर व इतर सुविधांची माहिती अद्ययावत करणे बाकी.",
+      "details_en": "Library, playground, community hall and other facility details are to be updated."
+    }
+  ],
+  "villageCulture": [
+    {
+      "name_mr": "गावाचा इतिहास व सण",
+      "name_en": "Village History & Festivals",
+      "details_mr": "गावाचा इतिहास, स्थानिक सण व परंपरांची माहिती येथे जोडावी.",
+      "details_en": "Village history, local festivals and traditions can be added here."
+    },
+    {
+      "name_mr": "स्थानिक वारसा व पर्यटन",
+      "name_en": "Local Heritage & Tourism",
+      "details_mr": "स्थानिक मंदिरे, वारसा स्थळे आणि पर्यटन स्थळांची माहिती येथे जोडावी.",
+      "details_en": "Add details of local temples, heritage sites and places of interest here."
+    },
+    {
+      "name_mr": "लोककला व संस्कृती",
+      "name_en": "Folk Art & Culture",
+      "details_mr": "लोककला, संगीत, परंपरा, स्थानिक खाद्यसंस्कृती आणि हस्तकलेची माहिती येथे जोडावी.",
+      "details_en": "Add folk art, music, traditions, local cuisine and handicrafts here."
+    }
+  ],
+  "employment": [
+    {
+      "name_mr": "स्थानिक रोजगार व कौशल्य",
+      "name_en": "Local Employment & Skills",
+      "details_mr": "स्थानिक रोजगार, प्रशिक्षण, स्वयं-सहाय्यता गट आणि कौशल्य विकासाची माहिती अद्ययावत करणे बाकी.",
+      "details_en": "Local jobs, training, self-help groups and skill development information is to be updated."
+    }
+  ],
+  "education": [
+    {
+      "name_mr": "शिक्षण व युवक कोपरा",
+      "name_en": "Education & Youth Corner",
+      "details_mr": "शाळा, विद्यार्थी कामगिरी, शिष्यवृत्ती, करिअर मार्गदर्शन आणि युवक उपक्रमांची माहिती येथे प्रकाशित केली जाईल.",
+      "details_en": "School information, student achievements, scholarships, career guidance and youth activities will be published here."
+    }
+  ],
+  "environment": [
+    {
+      "name_mr": "वृक्षारोपण व हरित उपक्रम",
+      "name_en": "Tree Plantation & Green Initiatives",
+      "details_mr": "वृक्षारोपण, पाणी संवर्धन, प्लास्टिकमुक्त अभियान आणि स्वच्छता उपक्रमांची माहिती येथे प्रकाशित केली जाईल.",
+      "details_en": "Tree plantation, water conservation, plastic-free campaigns and cleanliness initiatives will be published here."
+    },
+    {
+      "name_mr": "कृषी व उपजीविका",
+      "name_en": "Agriculture & Livelihood",
+      "details_mr": "पीक सल्ला, हवामान अद्यतने, शेतकरी यशोगाथा व बाजारभाव दुवे येथे जोडता येतील.",
+      "details_en": "Crop advisories, weather updates, farmer stories and market information links can be added here."
+    }
+  ],
+  "grievance": {
+    "intro_mr": "नागरिकांच्या सूचना व तक्रारींसाठी अधिकृत संपर्क तपशील किंवा शासनाच्या तक्रार निवारण पोर्टलचा दुवा येथे प्रकाशित करावा.",
+    "intro_en": "Publish official contact details or the government grievance portal link here.",
+    "portal_link": ""
+  },
+  "socialLinks": [
+    {
+      "label_mr": "ग्रामपंचायत / ग्रामविकास विभाग",
+      "label_en": "Gram Panchayat / Rural Development Department",
+      "url": "https://rdd.maharashtra.gov.in/"
+    }
+  ]
+}
