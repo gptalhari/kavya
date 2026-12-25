@@ -1,6 +1,6 @@
 media:
   input: public/uploads
-  output: uploads
+  output: /uploads
 
 content:
   - name: site_data
@@ -8,156 +8,404 @@ content:
     type: file
     path: data/site.json
     format: json
+
     fields:
       - name: village
         label: ग्रामपंचायत व संपर्क माहिती
         type: object
         fields:
-          - { name: name_mr, label: नाव (मराठी), type: string }
-          - { name: name_en, label: Name (English), type: string }
-          - { name: taluka_mr, label: तालुका, type: string }
-          - { name: taluka_en, label: Taluka, type: string }
-          - { name: district_mr, label: जिल्हा, type: string }
-          - { name: district_en, label: District, type: string }
-          - { name: phone, label: दूरध्वनी, type: string }
-          - { name: email, label: ई-मेल, type: string }
-          - { name: office_address_mr, label: कार्यालयाचा पत्ता (मराठी), type: text }
-          - { name: office_address_en, label: Office address (English), type: text }
-          - { name: office_hours_mr, label: कार्यालयीन वेळ, type: string }
-          - { name: office_hours_en, label: Office hours, type: string }
+          - name: name_mr
+            label: नाव (मराठी)
+            type: string
+
+          - name: name_en
+            label: Name (English)
+            type: string
+
+          - name: taluka_mr
+            label: तालुका
+            type: string
+
+          - name: taluka_en
+            label: Taluka
+            type: string
+
+          - name: district_mr
+            label: जिल्हा
+            type: string
+
+          - name: district_en
+            label: District
+            type: string
+
+          - name: phone
+            label: दूरध्वनी
+            type: string
+
+          - name: email
+            label: ई-मेल
+            type: string
+
+          - name: office_address_mr
+            label: कार्यालयाचा पत्ता (मराठी)
+            type: text
+
+          - name: office_address_en
+            label: Office Address (English)
+            type: text
+
+          - name: office_hours_mr
+            label: कार्यालयीन वेळ
+            type: string
+
+          - name: office_hours_en
+            label: Office Hours
+            type: string
+
       - name: hero
         label: मुख्यपृष्ठ मजकूर
         type: object
         fields:
-          - { name: welcome_mr, label: स्वागत संदेश (मराठी), type: string }
-          - { name: welcome_en, label: Welcome message (English), type: string }
-          - { name: intro_mr, label: परिचय (मराठी), type: text }
-          - { name: intro_en, label: Introduction (English), type: text }
-          - { name: announcement_mr, label: घोषणा (मराठी), type: text }
-          - { name: announcement_en, label: Announcement (English), type: text }
+          - name: welcome_mr
+            label: स्वागत संदेश (मराठी)
+            type: string
+
+          - name: welcome_en
+            label: Welcome Message (English)
+            type: string
+
+          - name: intro_mr
+            label: परिचय (मराठी)
+            type: text
+
+          - name: intro_en
+            label: Introduction (English)
+            type: text
+
+          - name: announcement_mr
+            label: घोषणा (मराठी)
+            type: text
+
+          - name: announcement_en
+            label: Announcement (English)
+            type: text
+
       - name: villageFacts
         label: गावाची झटपट माहिती
         type: object
         list: true
         fields:
-          - { name: label_mr, label: शीर्षक (मराठी), type: string }
-          - { name: label_en, label: Label (English), type: string }
-          - { name: value, label: मूल्य, type: string }
+          - name: label_mr
+            label: शीर्षक (मराठी)
+            type: string
+
+          - name: label_en
+            label: Label (English)
+            type: string
+
+          - name: value
+            label: मूल्य
+            type: string
+
       - name: notices
         label: सूचना व परिपत्रके
         type: object
         list: true
         fields:
-          - { name: title_mr, label: शीर्षक (मराठी), type: string }
-          - { name: title_en, label: Title (English), type: string }
-          - { name: date, label: दिनांक, type: date }
-          - { name: category, label: प्रकार, type: string }
-          - { name: body_mr, label: मजकूर (मराठी), type: text }
-          - { name: body_en, label: Text (English), type: text }
-          - { name: attachment, label: PDF / जोडपत्र दुवा, type: string }
-          - { name: pinned, label: महत्त्वाची सूचना, type: boolean }
+          - name: title_mr
+            label: शीर्षक (मराठी)
+            type: string
+
+          - name: title_en
+            label: Title (English)
+            type: string
+
+          - name: date
+            label: दिनांक
+            type: date
+
+          - name: category
+            label: प्रकार
+            type: string
+
+          - name: body_mr
+            label: मजकूर (मराठी)
+            type: text
+
+          - name: body_en
+            label: Text (English)
+            type: text
+
+          - name: attachment
+            label: PDF / जोडपत्र दुवा
+            type: string
+
+          - name: pinned
+            label: महत्त्वाची सूचना
+            type: boolean
+
       - name: developmentWorks
-        label: विकासकामे (फोटो अपलोड)
+        label: विकासकामे
         type: object
         list: true
         fields:
-          - { name: title_mr, label: कामाचे नाव (मराठी), type: string }
-          - { name: title_en, label: Work title (English), type: string }
-          - { name: location, label: ठिकाण, type: string }
-          - { name: date, label: दिनांक, type: date }
-          - { name: year, label: आर्थिक वर्ष, type: string }
-          - { name: cost, label: मंजूर / खर्च रक्कम (₹), type: number }
-          - { name: status, label: स्थिती, type: select, options: [प्रस्तावित, सुरू, पूर्ण] }
-          - { name: photo, label: कामाचा फोटो, type: image }
-          - { name: details_mr, label: तपशील (मराठी), type: text }
-          - { name: details_en, label: Details (English), type: text }
+          - name: title_mr
+            label: कामाचे नाव (मराठी)
+            type: string
+
+          - name: title_en
+            label: Work Title (English)
+            type: string
+
+          - name: location
+            label: ठिकाण
+            type: string
+
+          - name: date
+            label: दिनांक
+            type: date
+
+          - name: year
+            label: आर्थिक वर्ष
+            type: string
+
+          - name: cost
+            label: मंजूर / खर्च रक्कम (₹)
+            type: number
+
+          - name: status
+            label: स्थिती
+            type: select
+            options:
+              values:
+                - प्रस्तावित
+                - सुरू
+                - पूर्ण
+
+          - name: photo
+            label: कामाचा फोटो
+            type: image
+
+          - name: details_mr
+            label: तपशील (मराठी)
+            type: text
+
+          - name: details_en
+            label: Details (English)
+            type: text
+
       - name: initiatives
-        label: नवीन उपक्रम (फोटो अपलोड)
+        label: नवीन उपक्रम
         type: object
         list: true
         fields:
-          - { name: title_mr, label: उपक्रमाचे नाव (मराठी), type: string }
-          - { name: title_en, label: Initiative title (English), type: string }
-          - { name: location, label: ठिकाण, type: string }
-          - { name: date, label: दिनांक, type: date }
-          - { name: photo, label: उपक्रमाचा फोटो, type: image }
-          - { name: details_mr, label: तपशील (मराठी), type: text }
-          - { name: details_en, label: Details (English), type: text }
+          - name: title_mr
+            label: उपक्रमाचे नाव (मराठी)
+            type: string
+
+          - name: title_en
+            label: Initiative Title (English)
+            type: string
+
+          - name: location
+            label: ठिकाण
+            type: string
+
+          - name: date
+            label: दिनांक
+            type: date
+
+          - name: photo
+            label: उपक्रमाचा फोटो
+            type: image
+
+          - name: details_mr
+            label: तपशील (मराठी)
+            type: text
+
+          - name: details_en
+            label: Details (English)
+            type: text
+
       - name: schemes
-        label: योजना
+        label: शासकीय योजना
         type: object
         list: true
         fields:
-          - { name: name_mr, label: योजनेचे नाव (मराठी), type: string }
-          - { name: name_en, label: Scheme name (English), type: string }
-          - { name: details_mr, label: माहिती (मराठी), type: text }
-          - { name: details_en, label: Details (English), type: text }
-          - { name: link, label: अधिकृत दुवा, type: string }
+          - name: name_mr
+            label: योजनेचे नाव (मराठी)
+            type: string
+
+          - name: name_en
+            label: Scheme Name (English)
+            type: string
+
+          - name: details_mr
+            label: माहिती (मराठी)
+            type: text
+
+          - name: details_en
+            label: Details (English)
+            type: text
+
+          - name: link
+            label: अधिकृत दुवा
+            type: string
+
       - name: citizenServices
         label: नागरिक सेवा
         type: object
         list: true
         fields:
-          - { name: name_mr, label: सेवा (मराठी), type: string }
-          - { name: name_en, label: Service (English), type: string }
-          - { name: details_mr, label: माहिती (मराठी), type: text }
-          - { name: details_en, label: Details (English), type: text }
-          - { name: link, label: अधिकृत दुवा, type: string }
+          - name: name_mr
+            label: सेवा (मराठी)
+            type: string
+
+          - name: name_en
+            label: Service (English)
+            type: string
+
+          - name: details_mr
+            label: माहिती (मराठी)
+            type: text
+
+          - name: details_en
+            label: Details (English)
+            type: text
+
+          - name: link
+            label: अधिकृत दुवा
+            type: string
+
       - name: finance
         label: अर्थसंकल्प व पारदर्शकता
         type: object
         fields:
-          - { name: intro_mr, label: माहिती (मराठी), type: text }
-          - { name: intro_en, label: Information (English), type: text }
+          - name: intro_mr
+            label: माहिती (मराठी)
+            type: text
+
+          - name: intro_en
+            label: Information (English)
+            type: text
+
       - name: grievance
         label: तक्रार निवारण
         type: object
         fields:
-          - { name: intro_mr, label: माहिती (मराठी), type: text }
-          - { name: intro_en, label: Information (English), type: text }
-          - { name: portal_link, label: तक्रार पोर्टल दुवा, type: string }
+          - name: intro_mr
+            label: माहिती (मराठी)
+            type: text
+
+          - name: intro_en
+            label: Information (English)
+            type: text
+
+          - name: portal_link
+            label: तक्रार पोर्टल दुवा
+            type: string
+
       - name: infrastructure
         label: पायाभूत सुविधा
         type: object
         list: true
         fields:
-          - { name: name_mr, label: सुविधा (मराठी), type: string }
-          - { name: name_en, label: Facility (English), type: string }
-          - { name: details_mr, label: तपशील (मराठी), type: text }
-          - { name: details_en, label: Details (English), type: text }
+          - name: name_mr
+            label: सुविधा (मराठी)
+            type: string
+
+          - name: name_en
+            label: Facility (English)
+            type: string
+
+          - name: details_mr
+            label: तपशील (मराठी)
+            type: text
+
+          - name: details_en
+            label: Details (English)
+            type: text
+
       - name: villageCulture
         label: गावाची ओळख व संस्कृती
         type: object
         list: true
         fields:
-          - { name: name_mr, label: विषय (मराठी), type: string }
-          - { name: name_en, label: Topic (English), type: string }
-          - { name: details_mr, label: तपशील (मराठी), type: text }
-          - { name: details_en, label: Details (English), type: text }
+          - name: name_mr
+            label: विषय (मराठी)
+            type: string
+
+          - name: name_en
+            label: Topic (English)
+            type: string
+
+          - name: details_mr
+            label: तपशील (मराठी)
+            type: text
+
+          - name: details_en
+            label: Details (English)
+            type: text
+
       - name: employment
         label: रोजगार व कौशल्य विकास
         type: object
         list: true
         fields:
-          - { name: name_mr, label: विषय (मराठी), type: string }
-          - { name: name_en, label: Topic (English), type: string }
-          - { name: details_mr, label: तपशील (मराठी), type: text }
-          - { name: details_en, label: Details (English), type: text }
+          - name: name_mr
+            label: विषय (मराठी)
+            type: string
+
+          - name: name_en
+            label: Topic (English)
+            type: string
+
+          - name: details_mr
+            label: तपशील (मराठी)
+            type: text
+
+          - name: details_en
+            label: Details (English)
+            type: text
+
       - name: education
         label: शिक्षण व युवक कोपरा
         type: object
         list: true
         fields:
-          - { name: name_mr, label: विषय (मराठी), type: string }
-          - { name: name_en, label: Topic (English), type: string }
-          - { name: details_mr, label: तपशील (मराठी), type: text }
-          - { name: details_en, label: Details (English), type: text }
+          - name: name_mr
+            label: विषय (मराठी)
+            type: string
+
+          - name: name_en
+            label: Topic (English)
+            type: string
+
+          - name: details_mr
+            label: तपशील (मराठी)
+            type: text
+
+          - name: details_en
+            label: Details (English)
+            type: text
+
       - name: environment
         label: पर्यावरण व शाश्वत विकास
         type: object
         list: true
         fields:
-          - { name: name_mr, label: विषय (मराठी), type: string }
-          - { name: name_en, label: Topic (English), type: string }
-          - { name: details_mr, label: तपशील (मराठी), type: text }
-          - { name: details_en, label: Details (English), type: text }
+          - name: name_mr
+            label: विषय (मराठी)
+            type: string
+
+          - name: name_en
+            label: Topic (English)
+            type: string
+
+          - name: details_mr
+            label: तपशील (मराठी)
+            type: text
+
+          - name: details_en
+            label: Details (English)
+            type: text
